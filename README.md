@@ -1,3 +1,11 @@
+---
+title: Minutely
+sdk: docker
+app_port: 7860
+pinned: false
+license: mit
+---
+
 # Minutely - AI Meeting Summarizer
 
 Minutely is a zero-friction, full-stack AI Meeting Summarizer that extracts structured reports from meeting transcripts. Users can paste text notes or upload transcripts in TXT, Word (DOCX), or PDF formats to extract key decisions, action items with owners and priorities, speaker breakdowns, and export clean PDF reports.
@@ -134,7 +142,7 @@ Minutely is ready to deploy to Hugging Face Spaces using the Docker SDK:
    git init
    git add .
    git commit -m "initial deploy commit"
-   git remote add hf https://huggingface.co/spaces/YOUR_USERNAME/minutely
+   git remote add hf https://huggingface.co/spaces/YOUR_USERNAME/Minutely
    git push -u hf main --force
    ```
    Provide your Hugging Face username and your write access token when prompted.
